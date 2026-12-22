@@ -1,0 +1,14 @@
+{
+  "name": "DayDesk — plan your day",
+  "short_name": "DayDesk",
+  "description": "Tasks by priority, a filterable task database, note pages, a focus timer and brain games.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f2fc",
+  "theme_color": "#6d4aff",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
